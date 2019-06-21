@@ -28,3 +28,15 @@ let view (state: CounterState) (dispatch): View =
 
 <img width="200" src="https://github.com/JaggerJo/Avalonia.FuncUI/blob/master/github/img/counter_screenshot.png"/>
 
+# Using Avalonia Controls
+Support for all Avalonia Controls is built-in. You can use them like this:
+> Views.**{controlName}** [ attributes ]
+
+```fsharp
+Views.button [ attributes ]
+Views.textBox [ attributes ]
+Views.border [ attributes ]
+Views.tabControl [ attributes ]
+...
+```
+
