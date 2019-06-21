@@ -65,5 +65,7 @@ Pretty neat, Hah. Those overloads exist for a lot of attributes (you can also ad
 ```
 Attrs.background "green" // or "#00ff00"
 ```
-
+## Events
+Events are just like other attributes. You can easily recognize them by their prefix. Events are named like this
+> Attrs.on**{eventName}**
 
