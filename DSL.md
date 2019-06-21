@@ -41,7 +41,7 @@ Views.tabControl [ attributes ]
 ...
 ```
 
-Attributes are type safe, so you don't have to remember what Attributes a Button has. The compiler will complain if you try to use an unsupported attribute 😉.
+Attributes are type safe, so you don't have to remember what Attributes a Button has. The compiler will complain if you try to use an unsupported attribute 😉. (This applies to all kinds of attributes, including events, attached properties, ...)
 
 ```fsharp
 Views.button [
