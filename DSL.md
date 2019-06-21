@@ -66,7 +66,7 @@ Pretty neat, Hah. Those overloads exist for a lot of attributes (you can also ad
 Attrs.background "green" // or "#00ff00"
 ```
 ## 🔧 Properties
-For each .NET Property defined on an Avalonia Control there is a corresponding Attribute. It's that easy.
+For each .NET Property defined on an Avalonia Control there is a corresponding Attribute. Most of them are Property Attributes, but not all of them.
 
 ```fsharp
 Views.button [
