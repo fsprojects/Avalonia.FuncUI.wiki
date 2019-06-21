@@ -84,3 +84,30 @@ Attrs.grid_row 1
 Attrs.grid_column 1
 ...
 ```
+## 📦 Content Properties
+Content Properties are attributes containing either a single View or a list of Views. Here are some examples.
+``` fsharp
+// single view content
+Views.button [
+    Attrs.content (
+        Views.textBlock [
+            Attrs.text "some text"
+        ]
+    )
+]
+
+// content view list
+Views.stackPanel [
+    Attrs.children [
+        Views.textBlock [
+            Attrs.text "one"
+        ]
+        Views.textBlock [
+            Attrs.text "two"
+        ]
+        ...
+    ]
+]   
+
+```
+
