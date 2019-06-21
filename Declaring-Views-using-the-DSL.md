@@ -1,4 +1,4 @@
-F# is a great language to built DSLs (Domain Specific Languages), this library contains a [elm like](https://package.elm-lang.org/packages/elm/html/latest/) DSL used terrero des nNocribe Views.
+F# is a great language to built DSLs (Domain Specific Languages), this library contains a [elm like](https://package.elm-lang.org/packages/elm/html/latest/) DSL used to describe Views.
 
 ```fsharp
 let view (state: CounterState) (dispatch): View =
