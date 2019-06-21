@@ -65,7 +65,7 @@ Pretty neat, Hah. Those overloads exist for a lot of attributes (you can also ad
 ```
 Attrs.background "green" // or "#00ff00"
 ```
-## Events
+## ⚡ Events
 Events are just like other attributes. You can easily recognize them by their prefix. Events are named like this
 > Attrs.on**{eventName}**
 ```fsharp
@@ -75,7 +75,7 @@ Attrs.onKeyUp (fun sender args -> // do something )
 Attrs.onSelectionChanged (fun sender args -> // do something )
 ...
 ```
-## Attached Properties
+## 🧲 Attached Properties
 Attached Attributes are used like Events and normal Properties. As Events you can easily recognize them by their prefix. They begin with the control they are defined on ("Dockpanel", "Grid", …) and end with the name of the attached Property ("Dock, "Row", "Column", ...).
 > Attrs.**{control}**_**{name}**
 ```fsharp
