@@ -14,7 +14,7 @@ let view (state: CounterState) (dispatch): View =
                 Attrs.dockPanel_dock Dock.Bottom
                 Attrs.click (fun sender args -> dispatch Increment)
                 Attrs.content "+"
-erre   nN          ]
+            ]
             Views.textBlock [
                 Attrs.dockPanel_dock Dock.Top
                 Attrs.fontSize 48.0
@@ -28,7 +28,8 @@ erre   nN          ]
 
 <img width="200" src="https://github.com/JaggerJo/Avalonia.FuncUI/blob/master/github/img/counter_screenshot.png"/>
 
-# Using Avalonia Controls
+# Basics
+
 Support for all Avalonia Controls is built-in. You can use them like this:
 > Views.**{controlName}** [ attributes ]
 
