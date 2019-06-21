@@ -7,12 +7,12 @@ let view (state: CounterState) (dispatch): View =
         Attrs.children [
             Views.button [
                 Attrs.dockPanel_dock Dock.Bottom
-                Attrs.click (fun sender args -> dispatch Decrement)
+                Attrs.onClick (fun sender args -> dispatch Decrement)
                 Attrs.content "-"
             ]
             Views.button [
                 Attrs.dockPanel_dock Dock.Bottom
-                Attrs.click (fun sender args -> dispatch Increment)
+                Attrs.onClick (fun sender args -> dispatch Increment)
                 Attrs.content "+"
             ]
             Views.textBlock [
