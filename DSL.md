@@ -68,4 +68,10 @@ Attrs.background "green" // or "#00ff00"
 ## Events
 Events are just like other attributes. You can easily recognize them by their prefix. Events are named like this
 > Attrs.on**{eventName}**
-
+```fsharp
+Attrs.onClick (fun sender args -> // do something )
+Attrs.onKeyDown (fun sender args -> // do something )
+Attrs.onKeyUp (fun sender args -> // do something )
+Attrs.onSelectionChanged (fun sender args -> // do something )
+...
+```
