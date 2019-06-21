@@ -85,7 +85,10 @@ Attrs.grid_column 1
 ...
 ```
 ## 📦 Content Properties
-Content Properties are attributes containing either a single View or a list of Views. Here are some examples.
+Content Properties are attributes containing either a single View or a list of Views. They are often named `Content`,
+`Children`, `Items`, … you get it.
+
+Here are some examples.
 ``` fsharp
 // single view content
 Views.button [
