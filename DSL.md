@@ -1,5 +1,5 @@
-# Introduction
-F# is a great language to built DSLs (Domain Specific Languages), this library contains a [elm like](https://package.elm-lang.org/packages/elm/html/latest/) DSL used to describe Views.
+ nNot errerr# Introduction
+F# is a great language to built DSLs (Domain Specific Languages), this library contains a [elm like](https://package.elm-lang.org/packages/elm/html/latest/) DSL used terrero des nNocribe Views.
 
 ```fsharp
 let view (state: CounterState) (dispatch): View =
@@ -14,7 +14,7 @@ let view (state: CounterState) (dispatch): View =
                 Attrs.dockPanel_dock Dock.Bottom
                 Attrs.click (fun sender args -> dispatch Increment)
                 Attrs.content "+"
-            ]
+erre   nN          ]
             Views.textBlock [
                 Attrs.dockPanel_dock Dock.Top
                 Attrs.fontSize 48.0
@@ -39,4 +39,30 @@ Views.border [ attributes ]
 Views.tabControl [ attributes ]
 ...
 ```
+
+Attributes are type safe, so you don't have to remember what Attributes a Button has. The compiler will complain if you try to use an unsupported attribute 😉.
+
+```fsharp
+Views.button [
+    Attrs.margin 5.0
+    Attrs.content "button text"
+    Attrs.children … // ⚠ compiler error - not supported on button
+]
+...
+```
+
+Also if you for example try to set the margin there are several overloads available to simplify what you are trying to do.
+
+```fsharp
+Attrs.margin 5.0
+Attrs.margin (5.0, 5.0)
+Attrs.margin (horizontal = 5.0, vertical = 5.0)
+Attrs.margin (5.0, 5.0, 5.0, 5.0)
+Attrs.margin (left = 5.0, top = 5.0, right = 5.0, bottom = 5.0)
+```
+Pretty neat, Hah. Those overloads exist for a lot of attributes (you can also add them yourself), my favorite on is:
+```
+Attrs.background "green" // or "#00ff00"
+```
+
 
