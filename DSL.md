@@ -78,4 +78,9 @@ Attrs.onSelectionChanged (fun sender args -> // do something )
 ## Attached Properties
 Attached Attributes are used like Events and normal Properties. As Events you can easily recognize them by their prefix. They begin with the control they are defined on ("Dockpanel", "Grid", …) and end with the name of the attached Property ("Dock, "Row", "Column", ...).
 > Attrs.**{control}**_**{name}**
-
+```fsharp
+Attrs.dockPanel_dock Dock.Top
+Attrs.grid_row 1
+Attrs.grid_column 1
+...
+```
