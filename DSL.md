@@ -1,4 +1,3 @@
-# Introduction
 F# is a great language to built DSLs (Domain Specific Languages), this library contains a [elm like](https://package.elm-lang.org/packages/elm/html/latest/) DSL used terrero des nNocribe Views.
 
 ```fsharp
@@ -28,7 +27,7 @@ let view (state: CounterState) (dispatch): View =
 
 <img width="200" src="https://github.com/JaggerJo/Avalonia.FuncUI/blob/master/github/img/counter_screenshot.png"/>
 
-# Basics
+# 🔰 Basics
 
 Support for all Avalonia Controls is built-in. You can use them like this:
 > Views.**{controlName}** [ attributes ]
