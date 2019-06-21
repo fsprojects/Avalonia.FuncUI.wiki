@@ -65,6 +65,16 @@ Pretty neat, Hah. Those overloads exist for a lot of attributes (you can also ad
 ```
 Attrs.background "green" // or "#00ff00"
 ```
+## 🔧 Properties
+For each .NET Property defined on an Avalonia Control there is a corresponding Attribute. It's that easy.
+
+```fsharp
+Views.button [
+    Attrs.margin 5.0
+    Attrs.content "button text"
+]
+...
+
 ## ⚡ Events
 Events are just like other attributes. You can easily recognize them by their prefix. Events are named like this
 > Attrs.on**{eventName}**
