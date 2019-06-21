@@ -89,6 +89,7 @@ Content Properties are attributes containing either a single View or a list of V
 ``` fsharp
 // single view content
 Views.button [
+    // takes 'View' 
     Attrs.content (
         Views.textBlock [
             Attrs.text "some text"
@@ -98,6 +99,7 @@ Views.button [
 
 // content view list
 Views.stackPanel [
+    // takes 'View list' 
     Attrs.children [
         Views.textBlock [
             Attrs.text "one"
