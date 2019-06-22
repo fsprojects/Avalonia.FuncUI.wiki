@@ -94,6 +94,8 @@ Attrs.grid_row 1
 Attrs.grid_column 1
 ...
 ```
+> ⚠ Currently not all attached properties are supported / declared. This is currently in process, feel free to create an issue if something is missing
+
 ## 📦 Content Properties
 Content Properties are attributes containing either a single View or a list of Views. They are often named `Content`,
 `Children`, `Items`, … you get it.
