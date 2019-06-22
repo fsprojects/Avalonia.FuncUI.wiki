@@ -73,6 +73,7 @@ Views.button [
     Attrs.content "button text"
 ]
 ...
+```
 
 ## ⚡ Events
 Events are just like other attributes. You can easily recognize them by their prefix. Events are named like this
