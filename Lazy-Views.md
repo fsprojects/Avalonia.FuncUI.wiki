@@ -10,7 +10,7 @@ Views.viewLazy state dispatch (fun state dispatch ->
 )
 ```
 
-This is where view caching comes in handy. It can improve performance significantly. Below is a simple example that would normally not require view caching, but enough to show the point.
+This is where view caching comes in handy. It can improve performance significantly. Here is a simple example.
 
 ![lazy view gif](https://github.com/JaggerJo/Avalonia.FuncUI/blob/master/github/img/lazy-view-example.gif?raw=true)
 
