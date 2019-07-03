@@ -14,7 +14,7 @@ The following steps provide guidance for setting up a minimal POC app using the 
 
     `JaggerJo.Avalonia.FuncUI.Elmish`
 
-3. **Create** (or copy from the [example](https://github.com/JaggerJo/Avalonia.FuncUI/tree/master/src/Examples/CounterElmishExample)) **the following 3 files and add it to your project**.
+3. **Create the following 3 files and add it to your project and copy paste the code from the [example files](https://github.com/JaggerJo/Avalonia.FuncUI/tree/master/src/Examples/CounterElmishExample)**.
 
     - Lib.fs
     - Counter.fs
