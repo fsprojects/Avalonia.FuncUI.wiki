@@ -16,3 +16,8 @@ dotnet new funcui.full -n NewApp
 ```
 dotnet new funcui.quickstart -n NewApp
 ```
+
+You can check these templates in detail here
+- [Basic Template](./Basic-Template)
+- [Full Template](./Full-Template)
+- [Quickstart Template](./Quickstart-Template)
