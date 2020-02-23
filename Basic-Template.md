@@ -114,7 +114,7 @@ You can refer the patern represented here as MVU (Model, View, Update) and can l
 ```fsharp
 type State = { count : int }
 ```
-Also known as `Model` in the `MVU` acronym the `State` type represents the shape of your data for this module.
+Also known as `Model` in the `MVU` acronym. The `State` type represents the shape of your data for this module.
 
 In this case, we defined the shape of our data as `{ counter: int }` which means our model has a counter that contains an integer value. The init function gives us the initial value which we used inside `Program.fs`
 ```fsharp
