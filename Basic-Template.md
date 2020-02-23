@@ -1,5 +1,3 @@
-# Basic Template
-
 The basic template contains three files
 
 - **{ProjectName}**.fsproj
