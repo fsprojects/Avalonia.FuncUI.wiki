@@ -28,7 +28,7 @@ Reference `..\TestingExample\TestingExample.fsproj` added to the project.
 ```
 This gives us a [Full Template] and an Expecto project to start our testing.
 
-First, let's replace the default content of the tests inside `TestingExample.Tests.Sample.fs` with the following
+First, let's replace the default content of the tests inside `TestingExample.Tests/Sample.fs` with the following
 
 ```fsharp
 module Tests
