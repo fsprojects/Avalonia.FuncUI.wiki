@@ -155,6 +155,6 @@ test "Hello, World!" {
     Expect.equal actual "Hello, World!" "hello Should say Hello, World!"
 }
 ```
-If you wonder how to test your application using Expecto you can find that [here](./Unit-Testing-Avalonia-FuncUI-Apps)
+If you wonder how to test your application using Expecto (or another testing library) you can find that [here](./Unit-Testing-Avalonia-FuncUI-Apps)
 
 
