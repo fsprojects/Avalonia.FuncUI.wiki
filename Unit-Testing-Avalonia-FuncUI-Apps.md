@@ -4,7 +4,7 @@
 Testing `Avalonia.FuncUI apps` is pretty simple if you have previous experience using Elmish it should be not much different
 for the moment let's dive into it.
 
-> **Note**: For this document, we'll use [Expecto] unit test library.
+> **Note**: For this document, we'll use [Expecto] unit test library. though you should be able to accomplish the same with your preferred testing library
 
 
 I'm using Powershell Core but feel free to follow on the terminal you like most (if it's bash like remember to change `;` for `&`)
