@@ -1,4 +1,4 @@
-The **Quickstart Template** is intended to be used as a starting point for more *serious* projects, which means it includes more files that give you a lead on how you can do more complex things. It also is not intended to block you or dictate how you **MUST** do Avalonia.FuncUI applications. You can add/remove files/solutions as you want or need. It should not be an impediment for you, as we explained in the [Basic Template](./Basic-Template) all you need is a couple of files and `.net core` installed to get up and running.
+The **Quickstart Template** is intended to be used as a starting point for more *serious* projects, which means it includes more files that give you a lead on how you can do more complex things. It also is not intended to block you or dictate how you **MUST** do Avalonia.FuncUI applications. You can add/remove files/solutions as you want or need. It should not impede you, as we explained in the [Basic Template](./Basic-Template) all you need is a couple of files and `.net core` installed to get up and running.
 
 ### File Structure
 This is the File Structure for the Quickstart Template
@@ -89,7 +89,7 @@ type Host() as this =
         |> Program.withHost this
         |> Program.run
 ```
-[HostControls](https://github.com/AvaloniaCommunity/Avalonia.FuncUI/blob/master/src/Avalonia.FuncUI/Components/Hosts.fs#L24) are standalone controls, this is a different approach from what we saw at [Shell.fs](./Full-Template#shellfs) when including children structures, in that module we used the functions exposed by the *About.fs* and *Counter.fs* and integrated them with `Shell` our workflow, so we could intercept messages and act accordingly on the `Shell` module (for a better example on that check the [Music Player's Update function](https://github.com/AvaloniaCommunity/Avalonia.FuncUI/blob/master/src/Examples/Examples.MusicPlayer/Shell.fs#L109)). The Host control can act as an individual Control itself and handle its own workflow without having to expose its functions to the `Shell` module. If you know your control doesn't need any external input and doesn't have any output that might affect other Controls in your application (the about page could be an example of that as well) perhaps you may want to use the *HostControl* approach.
+[HostControls](https://github.com/AvaloniaCommunity/Avalonia.FuncUI/blob/master/src/Avalonia.FuncUI/Components/Hosts.fs#L24) are standalone controls, this is a different approach from what we saw at [Shell.fs](./Full-Template#shellfs) when including children structures, in that module we used the functions exposed by the *About.fs* and *Counter.fs* and integrated them with `Shell` our workflow, so we could intercept messages and act accordingly on the `Shell` module (for a better example on that check the [Music Player's Update function](https://github.com/AvaloniaCommunity/Avalonia.FuncUI/blob/master/src/Examples/Examples.MusicPlayer/Shell.fs#L109)). The Host control can act as an individual Control itself and handle its workflow without having to expose its functions to the `Shell` module. If you know your control doesn't need any external input and doesn't have any output that might affect other Controls in your application (the about page could be an example of that as well) perhaps you may want to use the *HostControl* approach.
 
 ## UserProfiles.fs
 The `UserProfiles` page exposes a `HostControl` similarly to the `TreeViewPage`. It also shows you some ways on how to work with internet resources like a Restful API
@@ -137,7 +137,7 @@ let update (msg: Msg) (state: State): State * Cmd<_> =
 `loadingImgs()` is an async function that does a bit of `Parallel` processing, if you come from javascript'land this is a version of `Promise.all(promiseArray)`. Once we're done with our async request we simply return what's expected from the update function, `The State` and the `Command` in this case an async command and the unmodified state, to update the state upon completion we'll use `SetUsers of (Users.UserEndpoint.Result * Bitmap) array`. The rest should be familiar and consistent with other the other templates we've discussed before
 
 # ProjectName.Core
-The core solution is a simple `.netstandard2.0` F# library. In fact, if you take a look at the `Library.fs` file you'll see the default values from `dotnet new classlib -lang F#`
+The core solution is a simple `.netstandard2.0` F# library. If you take a look at the `Library.fs` file you'll see the default values from `dotnet new classlib -lang F#`
 ```fsharp
 module Say =
     let hello name = sprintf "Hello, %s" name
@@ -147,7 +147,7 @@ the `Users.fs` file includes an example of fetching resources over the network u
 
 
 # ProjectName.Core.Tests
-Lastly the Tests solution includes a sample suite of tests including a `Hello World` test
+Lastly, the Tests solution includes a sample suite of tests including a `Hello World` test
 ```fsharp
 test "Hello, World!" {
     /// Testing our Core Library
@@ -156,7 +156,5 @@ test "Hello, World!" {
 }
 ```
 If you wonder how to test your application using Expecto you can find that [here](./Unit-Testing-Avalonia-FuncUI-Apps)
-
-
 
 
